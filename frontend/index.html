@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Rora</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+
+            <h1>Rora</h1>
+
+            <button
+                id="new-chat-button"
+                class="new-chat-button"
+            >
+                + New Chat
+            </button>
+
+        </div>
+
+        <div class="sidebar-footer">
+
+            <p>AI Assistant</p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Chat -->
+
+    <main class="chat-area">
+
+        <header class="chat-header">
+
+            <h2>Rora</h2>
+
+            <span>
+                AI Assistant
+            </span>
+
+        </header>
+
+
+        <section
+            id="chat-container"
+            class="chat-container"
+        >
+
+            <div class="welcome">
+
+                <h2>
+                    How can I help you?
+                </h2>
+
+                <p>
+                    Ask Rora anything.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Input -->
+
+        <div class="input-wrapper">
+
+            <div class="input-area">
+
+                <textarea
+                    id="message-input"
+                    placeholder="Message Rora..."
+                    rows="1"
+                ></textarea>
+
+                <button
+                    id="send-button"
+                    title="Send"
+                >
+                    ➤
+                </button>
+
+            </div>
+
+            <p class="disclaimer">
+                Rora can make mistakes. Check important information.
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
